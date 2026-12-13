@@ -19,8 +19,8 @@ This project utilizes a CNN architecture trained on a custom dataset containing 
 
 To use this project, simply clone the repository to your local machine:
 
-```
-git clone https://github.com/NVS-MIT-SHRIKANTSHINDE/Accident-Detection-CNN.git
+```bash
+git clone https://github.com/shrikantshinde-dev/Accident-Detection-CNN.git
 ```
 
 Then, navigate to the project directory and install the required dependencies:
@@ -46,6 +46,10 @@ Contributions to this project are welcome! If you have any suggestions, bug fixe
 
 - This project was inspired by the need for automated accident detection systems to improve road safety.
 - Special thanks to contributors and open-source libraries used in this project.
+
+## Author
+
+**Shrikant Shinde** — [GitHub](https://github.com/shrikantshinde-dev)
 
 ---
 
